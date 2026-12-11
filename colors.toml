@@ -1,0 +1,39 @@
+# PlaySkill — crisp white & soft lavender ground with PlaySkill purple (#6600cc), pink (#ff4782), and cyan (#26d8f7).
+# Source: playskill-video-dev Studio UI & studio/play-skill.svg.
+mode = "light"
+
+accent = "#6600cc"
+selection = "#dfd3f5"
+muted = "#6e5f8c"
+
+splash_accent = "#ff4782"
+icon_mark = "#6600cc"
+
+background = "#f8f6fc"
+dark_background = "#efeaf8"
+darker_background = "#e4dcf2"
+lighter_background = "#ebe4f7"
+
+foreground = "#1c1033"
+dark_foreground = "#554770"
+light_foreground = "#362554"
+bright_foreground = "#120824"
+
+hyprland_active_border = "rgba(6600ccee) rgba(ff4782ee) 45deg"
+hyprland_inactive_border = "rgba(d7cde9aa)"
+
+red = "#d9235f"
+yellow = "#b06500"
+orange = "#c44516"
+green = "#0a8057"
+cyan = "#007c94"
+blue = "#3646c4"
+magenta = "#6600cc"
+brown = "#7a4424"
+
+bright_red = "#c41954"
+bright_yellow = "#bd7000"
+bright_green = "#0c8f62"
+bright_cyan = "#0089a3"
+bright_blue = "#4c58db"
+bright_magenta = "#7c22e8"
